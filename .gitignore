@@ -1,0 +1,12 @@
+# Frontend React (Vite)
+node_modules/
+dist/
+.env
+.env.local
+
+# Backend Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
