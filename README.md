@@ -1,5 +1,8 @@
 # PLTA Intelligence: Simulation System
 
+<img width="946" height="448" alt="Screenshot 2026-07-03 102450" src="https://github.com/user-attachments/assets/c2e3a6e1-811f-4010-aae2-8a524c018204" />
+
+
 Proyek ini merupakan sistem simulator Digital Twin berbasis web untuk memodelkan, memprediksi kapasitas daya hidrolika, serta menganalisis risiko operasional Pembangkit Listrik Tenaga Air (PLTA).
 
 Tech Stack
