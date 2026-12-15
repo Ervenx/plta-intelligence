@@ -140,7 +140,7 @@ export default function App() {
               <span className="text-[11px] font-bold text-[#151515] tracking-wider uppercase">Simulasi Pemodelan PLTA • v1.0 — Single Page App</span>
             </div>
             
-            <h1 className="text-[4rem] lg:text-[4.5rem] font-black tracking-tighter text-[#151515] mb-2 leading-[1.05]">
+            <h1 className="text-[2.75rem] sm:text-[4rem] lg:text-[4.5rem] font-black tracking-tighter text-[#151515] mb-2 leading-[1.05]">
               PLTA <span className="italic text-[#003AD2] font-bold tracking-normal pr-2" style={{ fontFamily: "'Playfair Display', serif" }}>Intelligence</span><br />
               Forecasting &<br />
               Monte Carlo
@@ -183,7 +183,7 @@ export default function App() {
 
             <div className="absolute top-8 left-0 lg:left-4 z-20 bg-white p-4 rounded-2xl shadow-xl border border-gray-100 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
               <p className="text-[10px] font-extrabold text-gray-400 tracking-widest uppercase mb-1">Forecast Horizon</p>
-              <p className="text-sm font-bold text-gray-800"><span className="text-[#003AD2]">6 Bulan</span> • CI 90%</p>
+              <p className="text-sm font-bold text-gray-800"><span className="text-[#003AD2]">6 Bulan</span> • CI 80%</p>
             </div>
 
             <div className="absolute -bottom-6 left-4 lg:-left-8 z-30 bg-white p-6 rounded-3xl shadow-[0_20px_50px_-12px_rgba(0,0,0,0.2)] border border-gray-100 w-[280px] animate-in fade-in slide-in-from-bottom-8 duration-700 delay-500">
@@ -195,7 +195,7 @@ export default function App() {
               </div>
               <div className="flex items-baseline gap-1 mb-6">
                 <h3 className="text-4xl font-black text-[#003AD2] tracking-tighter">
-                  {basePower ? basePower : "41.1"}
+                  {basePower ? basePower : "40.02"}
                 </h3>
                 <span className="text-sm font-bold text-gray-500">MW</span>
               </div>
