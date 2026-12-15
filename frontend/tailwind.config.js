@@ -7,8 +7,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        blueVibrant: '#047ADB',
-        orangeEnergy: '#FF9305',
+        blueVibrant: '#003AD2',
+        limeEnergy: '#CCED5D',
         blackCharcoal: '#151515',
         bgCanvas: '#F8FAFC',
         surfacePanel: '#FFFFFF',
