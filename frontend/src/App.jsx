@@ -307,7 +307,7 @@ export default function App() {
                   </div>
                   <div className="h-80 w-full">
                     <ResponsiveContainer width="100%" height="100%">
-                      <LineChart data={forecastData} margin={{ top: 5, right: 10, left: -20, bottom: 0 }}>
+                      <LineChart data={forecastData} margin={{ top: 5, right: 10, left: -20, bottom: 15 }}>
                         <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#f0f0f0" />
                         <XAxis dataKey="time" axisLine={false} tickLine={false} tick={{fill: '#a0aec0', fontSize: 13, fontWeight: 700}} dy={15} />
                         <YAxis axisLine={false} tickLine={false} tick={{fill: '#a0aec0', fontSize: 13, fontWeight: 700}} />
@@ -326,7 +326,7 @@ export default function App() {
                   </div>
                   <div className="h-80 w-full">
                     <ResponsiveContainer width="100%" height="100%">
-                      <AreaChart data={monteCarloData} margin={{ top: 5, right: 10, left: -20, bottom: 0 }}>
+                      <AreaChart data={monteCarloData} margin={{ top: 5, right: 10, left: -20, bottom: 15 }}>
                         <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#f0f0f0" />
                         <XAxis dataKey="prob" axisLine={false} tickLine={false} tick={{fill: '#a0aec0', fontSize: 13, fontWeight: 700}} dy={15} />
                         <YAxis axisLine={false} tickLine={false} tick={{fill: '#a0aec0', fontSize: 13, fontWeight: 700}} />
